@@ -1,0 +1,273 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #e2e8f0;
+  background:
+    radial-gradient(circle at top left, rgba(59, 130, 246, 0.28), transparent 16%),
+    linear-gradient(180deg, #0f172a 0%, #111827 55%, #0b1120 100%);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 14px;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(15, 23, 42, 0.8);
+  color: #f8fafc;
+  padding: 0.8rem 0.9rem;
+}
+
+label {
+  display: block;
+  font-size: 0.95rem;
+  color: #cbd5e1;
+}
+
+label + label,
+.inline-fields label + label {
+  margin-top: 0.85rem;
+}
+
+.page-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.hero-panel,
+.panel {
+  background: rgba(15, 23, 42, 0.88);
+  border: 1px solid rgba(59, 130, 246, 0.12);
+  border-radius: 24px;
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.28);
+}
+
+.hero-panel {
+  padding: 1.8rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-panel h1 {
+  margin: 0.35rem 0 0.7rem;
+  font-size: 2rem;
+}
+
+.hero-copy {
+  max-width: 48rem;
+  margin: 0;
+  color: #cbd5e1;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #93c5fd;
+  font-size: 0.78rem;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(120px, 1fr));
+  gap: 1rem;
+  min-width: 280px;
+}
+
+.hero-stats div {
+  padding: 1rem;
+  border-radius: 20px;
+  background: rgba(30, 41, 59, 0.75);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.hero-stats strong {
+  font-size: 1.5rem;
+}
+
+.hero-stats span {
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.panel {
+  padding: 1.3rem;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.panel-header h2 {
+  margin: 0.3rem 0 0;
+}
+
+.panel-header span {
+  color: #93c5fd;
+  font-size: 0.95rem;
+}
+
+.inline-fields {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.primary-btn {
+  margin-top: 1rem;
+  background: linear-gradient(135deg, #38bdf8, #3b82f6);
+  color: #08111f;
+  font-weight: 700;
+}
+
+.secondary-btn {
+  background: rgba(59, 130, 246, 0.16);
+  color: #dbeafe;
+}
+
+.danger-btn {
+  background: rgba(248, 113, 113, 0.16);
+  color: #fecaca;
+}
+
+.tasks-panel {
+  margin-top: 1rem;
+}
+
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.task-card {
+  border-radius: 20px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(15, 23, 42, 0.84);
+  padding: 1rem;
+}
+
+.task-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: start;
+}
+
+.task-card-top h3 {
+  margin: 0.2rem 0 0;
+}
+
+.task-priority {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+  color: #93c5fd;
+}
+
+.task-description {
+  min-height: 3rem;
+  color: #cbd5e1;
+}
+
+.task-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.task-actions {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 0.6rem;
+}
+
+.chip {
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  text-transform: capitalize;
+  font-size: 0.86rem;
+  background: rgba(59, 130, 246, 0.16);
+  color: #dbeafe;
+}
+
+.chip.todo { background: rgba(59, 130, 246, 0.18); }
+.chip.in-progress { background: rgba(251, 191, 36, 0.2); color: #fde68a; }
+.chip.review { background: rgba(244, 114, 182, 0.2); color: #fbcfe8; }
+.chip.done { background: rgba(74, 222, 128, 0.2); color: #bbf7d0; }
+
+.error-text {
+  color: #fca5a5;
+}
+
+.empty-state {
+  color: #cbd5e1;
+}
+
+@media (max-width: 900px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-panel {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-shell {
+    padding: 1rem;
+  }
+
+  .hero-stats,
+  .inline-fields,
+  .task-actions {
+    grid-template-columns: 1fr;
+  }
+}
